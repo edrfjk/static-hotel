@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="56" height="56" viewBox="0 0 56 56">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_3945" data-name="Rectangle 3945" width="48" height="48" transform="translate(772.5 1070.289)" fill="#d0d0d0"/>
+    </clipPath>
+  </defs>
+  <g id="event_services_03" transform="translate(-946 789)">
+    <rect id="Rectangle_3944" data-name="Rectangle 3944" width="56" height="56" transform="translate(946 -789)" fill="#fff"/>
+    <g id="Mask_Group_40" data-name="Mask Group 40" transform="translate(175.5 -1856.289)" clip-path="url(#clip-path)">
+      <g id="Building-Construction_Architectural-Features_architecture-window-1" data-name="Building-Construction / Architectural-Features / architecture-window-1" transform="translate(321.5 839.082)">
+        <g id="Group_23" data-name="Group 23" transform="translate(463 234.992)">
+          <g id="architecture-window-1">
+            <path id="Shape_158" data-name="Shape 158" d="M463.5,245.4h27" transform="translate(-463 -229.681)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path id="Shape_159" data-name="Shape 159" d="M463.5,251.209h27" transform="translate(-463 -226.495)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path id="Shape_160" data-name="Shape 160" d="M469.313,245.4v20" transform="translate(-459.813 -229.681)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path id="Shape_161" data-name="Shape 161" d="M475.127,245.4v20" transform="translate(-456.627 -229.681)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path id="Shape_162" data-name="Shape 162" d="M475.082,234.707v16l-9-12" transform="translate(-461.581 -234.992)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path id="Shape_163" data-name="Shape 163" d="M471.72,249.326l10-12" transform="translate(-458.22 -233.611)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path id="Shape_164" data-name="Shape 164" d="M490.5,268.707c0,.845-.155,2-1,2h-25c-.845,0-1-1.155-1-2v-20c0-7.611,5.389-14,13-14a14.158,14.158,0,0,1,14,14Z" transform="translate(-463 -234.992)" fill="none" stroke="#022741" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

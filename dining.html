@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hôtel - Dining</title>
+
+<!-- Luxury fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/dining.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <div class="container topstrip">
+    <div class="left-tools">
+      <div class="lang-wrap">
+        <select class="lang" aria-label="Language selector">
+          <option selected>English</option>
+          <option>Français</option>
+          <option>简体中文</option>
+        </select>
+      </div>
+    </div>
+    <div class="brand" aria-label="Hotel brand">
+      <div class="title">HÔTEL &nbsp;<span class="de">de </span> &nbsp; Montclair</div>
+      <div class="sub">AN ARGENTE BELLE</div>
+      <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+    </div>
+    <div class="cta-wrap"><a href="#" class="cta">CHECK<br>RATES</a></div>
+  </div>
+
+  <div class="subnav-rail">
+    <nav class="container primary" id="primaryNav">
+      <a href="#" data-subnav="overview">Overview</a><span class="dot"></span>
+      <a href="#" data-subnav="accommodations">Accommodations</a><span class="dot"></span>
+      <a href="#" data-subnav="dining" class="active">Dining</a><span class="dot"></span>
+      <a href="#" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+      <a href="#" data-subnav="events">Events</a><span class="dot"></span>
+      <a href="#" data-subnav="gallery">Gallery</a><span class="dot"></span>
+      <a href="#" data-subnav="about">About Us</a>
+    </nav>
+    <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <img src="images/hero.jpg" alt="Dining">
+  <h2 class="hero-title">Dining</h2>
+  <div class="booking-bar">
+    <div class="booking-field" id="fieldDates" aria-haspopup="dialog">
+      <div class="booking-label">CHECK IN – CHECK OUT</div>
+      <div class="booking-value"><span id="datesValue">Select dates</span><span aria-hidden="true">▾</span></div>
+    </div>
+    <div class="booking-field" id="fieldGuests" aria-haspopup="dialog">
+      <div class="booking-label">GUESTS & ROOMS</div>
+      <div class="booking-value"><span id="guestsValue">2 Adults, 0 Children, 1 Room</span><span aria-hidden="true">▾</span></div>
+    </div>
+    <button class="booking-cta" id="barCta">CHECK RATES</button>
+  </div>
+</div>
+
+<!-- ===== DINING INTRO ===== -->
+<section class="container intro-section" id="dining-intro">
+  <div class="intro-content">
+    <div class="intro-text">
+      <h2 class="intro-title">Culinary Experiences</h2>
+      <p class="section-intro">
+        Hôtel de Montclair offers a range of exquisite dining experiences, from fine French cuisine 
+        at our Main Restaurant to casual elegance at the Bar & Lounge, Café, Private Dining, and 
+        In-Room Dining. Each space blends Parisian charm with contemporary sophistication.
+      </p>
+      <div class="intro-rule rule"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAIN RESTAURANT SECTION ===== -->
+<section id="dining-main" class="dining-section container">
+  <h2 class="section-title">Main Restaurant</h2>
+  <p class="section-intro">
+    Experience classic French cuisine crafted by our master chefs, in a refined and elegant atmosphere.
+  </p>
+
+  <article class="dining-content" data-dining-id="main-restaurant">
+    <div class="dining-gallery">
+      <div class="main-image">
+        <img src="images/dining/main1.webp" alt="Main Restaurant" class="active" data-index="0"/>
+        <img src="images/dining/main2.webp" alt="Main Restaurant Interior" data-index="1"/>
+        <img src="images/dining/main3.webp" alt="Main Restaurant Dish" data-index="2"/>
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="dining-info">
+      <h3 class="dining-title">Main Restaurant</h3>
+      <p class="dining-desc">
+        Our signature restaurant offers seasonal French cuisine prepared with the finest ingredients, 
+        complemented by an extensive wine selection and elegant service.
+      </p>
+      <ul class="dining-stats">
+        <li><img src="images/guests.svg" alt="" class="icon"><span class="value">Up to 80 Guests</span></li>
+        <li><img src="images/area.svg" alt="" class="icon"><span class="value">Fine Dining</span></li>
+        <li><img src="images/clock.svg" alt="" class="icon"><span class="value">Lunch & Dinner</span></li>
+      </ul>
+      <div class="dining-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== BAR & LOUNGE SECTION ===== -->
+<section id="dining-bar" class="dining-section container">
+  <h2 class="section-title">Bar & Lounge</h2>
+  <p class="section-intro">
+    Relax with crafted cocktails, fine wines, and gourmet small plates in an intimate and stylish setting.
+  </p>
+
+  <article class="dining-content" data-dining-id="bar-lounge">
+    <div class="dining-gallery">
+      <div class="main-image">
+        <img src="images/dining/bar1.webp" alt="Bar & Lounge" class="active" data-index="0"/>
+        <img src="images/dining/bar2.webp" alt="Bar Interior" data-index="1"/>
+        <img src="images/dining/bar3.webp" alt="Cocktails" data-index="2"/>
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="dining-info">
+      <h3 class="dining-title">Bar & Lounge</h3>
+      <p class="dining-desc">
+        Enjoy signature cocktails, premium spirits, and a relaxed atmosphere ideal for socializing or unwinding after a day in Paris.
+      </p>
+      <ul class="dining-stats">
+        <li><img src="images/guests.svg" alt="" class="icon"><span class="value">Up to 50 Guests</span></li>
+        <li><img src="images/area.svg" alt="" class="icon"><span class="value">Bar & Lounge</span></li>
+        <li><img src="images/clock.svg" alt="" class="icon"><span class="value">5pm – 1am</span></li>
+      </ul>
+      <div class="dining-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== CAFÉ SECTION ===== -->
+<section id="dining-cafe" class="dining-section container">
+  <h2 class="section-title">Café</h2>
+  <p class="section-intro">
+    Casual dining with freshly baked pastries, gourmet coffee, and light fare in a charming Parisian café setting.
+  </p>
+
+  <article class="dining-content" data-dining-id="cafe">
+    <div class="dining-gallery">
+      <div class="main-image">
+        <img src="images/dining/cafe1.webp" alt="Café" class="active" data-index="0"/>
+        <img src="images/dining/cafe2.webp" alt="Café Interior" data-index="1"/>
+        <img src="images/dining/cafe3.webp" alt="Pastries" data-index="2"/>
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="dining-info">
+      <h3 class="dining-title">Café</h3>
+      <p class="dining-desc">
+        Enjoy artisanal coffees, teas, and freshly baked pastries in a cozy, elegant café environment.
+      </p>
+      <ul class="dining-stats">
+        <li><img src="images/guests.svg" alt="" class="icon"><span class="value">Up to 30 Guests</span></li>
+        <li><img src="images/area.svg" alt="" class="icon"><span class="value">Casual Dining</span></li>
+        <li><img src="images/clock.svg" alt="" class="icon"><span class="value">7am – 6pm</span></li>
+      </ul>
+      <div class="dining-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== PRIVATE DINING SECTION ===== -->
+<section id="dining-private" class="dining-section container">
+  <h2 class="section-title">Private Dining</h2>
+  <p class="section-intro">
+    Elegant private rooms for intimate gatherings, business dinners, or special occasions, with bespoke menus.
+  </p>
+
+  <article class="dining-content" data-dining-id="private-dining">
+    <div class="dining-gallery">
+      <div class="main-image">
+        <img src="images/dining/private1.webp" alt="Private Dining" class="active" data-index="0"/>
+        <img src="images/dining/private2.webp" alt="Private Dining Room" data-index="1"/>
+        <img src="images/dining/private3.webp" alt="Private Dinner" data-index="2"/>
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="dining-info">
+      <h3 class="dining-title">Private Dining</h3>
+      <p class="dining-desc">
+        Host private dinners and celebrations with tailored menus, elegant decor, and attentive service.
+      </p>
+      <ul class="dining-stats">
+        <li><img src="images/guests.svg" alt="" class="icon"><span class="value">Up to 20 Guests</span></li>
+        <li><img src="images/area.svg" alt="" class="icon"><span class="value">Private Room</span></li>
+        <li><img src="images/clock.svg" alt="" class="icon"><span class="value">By Reservation</span></li>
+      </ul>
+      <div class="dining-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== IN-ROOM DINING SECTION ===== -->
+<section id="dining-inroom" class="dining-section container">
+  <h2 class="section-title">In-Room Dining</h2>
+  <p class="section-intro">
+    Gourmet meals delivered directly to your room, available 24/7, with a curated menu of local and international dishes.
+  </p>
+
+  <article class="dining-content" data-dining-id="inroom-dining">
+    <div class="dining-gallery">
+      <div class="main-image">
+        <img src="images/dining/inroom1.webp" alt="In-Room Dining" class="active" data-index="0"/>
+        <img src="images/dining/inroom2.webp" alt="Room Service Dish" data-index="1"/>
+        <img src="images/dining/inroom3.webp" alt="In-Room Dining Setup" data-index="2"/>
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="dining-info">
+      <h3 class="dining-title">In-Room Dining</h3>
+      <p class="dining-desc">
+        Enjoy a curated selection of gourmet dishes in the privacy of your room, served anytime throughout the day.
+      </p>
+      <ul class="dining-stats">
+        <li><img src="images/guests.svg" alt="" class="icon"><span class="value">Room Service</span></li>
+        <li><img src="images/area.svg" alt="" class="icon"><span class="value">Private Dining</span></li>
+        <li><img src="images/clock.svg" alt="" class="icon"><span class="value">24/7</span></li>
+      </ul>
+      <div class="dining-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== CHEFS / TEAM SECTION ===== -->
+<section id="dining-team" class="dining-section container">
+  <h2 class="section-title">Meet Our Chefs</h2>
+  <p class="section-intro">
+    Our culinary team brings passion, creativity, and expertise to every dining experience. 
+    Discover the talented chefs and staff behind our exquisite menus.
+  </p>
+
+  <div class="team-grid">
+    <!-- Chef 1 -->
+    <article class="team-member">
+      <div class="team-photo">
+        <img src="images/chefs/chef1.webp" alt="Chef Jean Dupont">
+      </div>
+      <div class="team-info">
+        <h3 class="team-name">Jean Dupont</h3>
+        <p class="team-role">Executive Chef</p>
+        <p class="team-bio">
+          With over 20 years of experience in French haute cuisine, Chef Jean leads our main restaurant with creativity and passion.
+        </p>
+      </div>
+    </article>
+
+    <!-- Chef 2 -->
+    <article class="team-member">
+      <div class="team-photo">
+        <img src="images/chefs/chef2.webp" alt="Chef Marie Leclerc">
+      </div>
+      <div class="team-info">
+        <h3 class="team-name">Marie Leclerc</h3>
+        <p class="team-role">Pastry Chef</p>
+        <p class="team-bio">
+          Marie creates delicate pastries and desserts that perfectly complement our culinary offerings, combining artistry and flavor.
+        </p>
+      </div>
+    </article>
+
+    <!-- Chef 3 -->
+    <article class="team-member">
+      <div class="team-photo">
+        <img src="images/chefs/chef3.webp" alt="Chef Antoine Rousseau">
+      </div>
+      <div class="team-info">
+        <h3 class="team-name">Antoine Rousseau</h3>
+        <p class="team-role">Sous Chef</p>
+        <p class="team-bio">
+          Antoine ensures that every dish meets our high standards, blending traditional techniques with modern innovation.
+        </p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER & FOOTER ===== -->
+<section class="newsletter-section news" id="newsletter-overview">
+  <div class="newsletter-container container">
+    <div class="newsletter-eyebrow eyebrow">Stay in touch</div>
+    <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+      <input type="email" placeholder="Email address" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <div>
+      <div class="eyebrow" style="color:#d0e2f1">Hôtel de Crillon</div>
+      <p style="margin:8px 0 0">10 Place de la Concorde, 75008 Paris</p>
+      <p style="margin:6px 0 0">+33 (0)1 44 71 15 00</p>
+    </div>
+    <div>
+      <strong>Explore</strong>
+      <a href="#">Rooms & Suites</a>
+      <a href="#">Dining</a>
+      <a href="#">Sense® Spa</a>
+      <a href="#">Offers</a>
+    </div>
+    <div>
+      <strong>Experiences</strong>
+      <a href="#">City Guides</a>
+      <a href="#">Cultural Tours</a>
+      <a href="#">Family</a>
+    </div>
+    <div>
+      <strong>About</strong>
+      <a href="#">Gallery</a>
+      <a href="#">Location</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+  <div class="container copy">© Your Brand — Educational demo inspired by Hôtel de Crillon.</div>
+</footer>
+
+<!-- DATE & GUEST MODALS, UNIVERSAL MODAL -->
+<div class="overlay" id="dateOverlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dateTitle">
+    <div class="modal-header">
+      <div id="dateTitle">Date Selection</div>
+      <div class="close-x" data-close="dateOverlay" role="button" aria-label="Close">✕</div>
+    </div>
+    <div class="modal-body">
+      <div class="cal-toolbar">
+        <button class="nav-btn" id="prevMonth" aria-label="Previous month">‹</button>
+        <div id="rangeLabel" style="font-weight:700;letter-spacing:.08rem"></div>
+        <button class="nav-btn" id="nextMonth" aria-label="Next month">›</button>
+      </div>
+      <div class="month-wrap" id="monthWrap"></div>
+      <div class="cal-summary" id="calSummary">Pick a check-in then check-out date.</div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="guestOverlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="guestTitle">
+    <div class="modal-header">
+      <div id="guestTitle">GUESTS & ROOMS</div>
+      <div class="close-x" data-close="guestOverlay" role="button" aria-label="Close">✕</div>
+    </div>
+    <div class="modal-body">
+      <div class="form-row">
+        <div class="input"><span>Adults</span><select id="adults"></select></div>
+        <div class="input"><span>Children</span><select id="children"></select></div>
+        <div class="input"><span>Rooms</span><select id="rooms"></select></div>
+      </div>
+      <div id="childrenAges" class="children-ages" style="display:none">
+        <strong style="display:block;margin-bottom:8px">Children Ages</strong>
+        <div class="ages-grid" id="agesGrid"></div>
+      </div>
+      <div class="confirm-bar"><button class="btn-confirm" id="confirmGuests">CONFIRM</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Dining Modal
+<div id="modal-overlay-dining" class="modal-overlay">
+  <div class="modal-dining">
+    <button class="modal-close">&times;</button>
+    <h3 class="modal-title"></h3>
+    <div class="modal-gallery"></div>
+    <p class="modal-desc"></p>
+    <ul class="modal-stats"></ul>
+    <div class="collapsible-section"><button class="collapsible-btn">Menu</button><div class="collapsible-content"></div></div>
+    <div class="collapsible-section"><button class="collapsible-btn">Terms</button><div class="collapsible-content"></div></div>
+    <button class="modal-btn primary">Book Now</button>
+  </div>
+</div>
+
+-->
+
+<script src="script.js"></script>
+</body>
+</html>

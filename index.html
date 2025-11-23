@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hôtel</title>
+
+<!-- Luxury fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <div class="container topstrip">
+    <div class="left-tools">
+      <div class="lang-wrap">
+        <select class="lang" aria-label="Language selector">
+          <option selected>English</option>
+          <option>Français</option>
+          <option>简体中文</option>
+        </select>
+      </div>
+    </div>
+    <div class="brand" aria-label="Hotel brand">
+      <div class="title">HÔTEL &nbsp;<span class="de">de </span> &nbsp; Montclair</div>
+      <div class="sub">AN ARGENTE BELLE</div>
+      <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+    </div>
+    <div class="cta-wrap"><a href="booking.html" class="cta">CHECK<br>RATES</a></div>
+  </div>
+
+  <div class="subnav-rail">
+    <nav class="container primary" id="primaryNav">
+      <a href="#" data-subnav="overview" class="active">Overview</a><span class="dot"></span>
+      <a href="#" data-subnav="accommodations">Accommodations</a><span class="dot"></span>
+      <a href="#" data-subnav="dining">Dining</a><span class="dot"></span>
+      <a href="#" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+      <a href="#" data-subnav="events">Events</a><span class="dot"></span>
+      <a href="#" data-subnav="gallery">Gallery</a><span class="dot"></span>
+      <a href="#" data-subnav="about">About Us</a>
+    </nav>
+    <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+  </div>
+</header>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <img src="images/hero.jpg" alt="Hotel">
+    <div class="booking-bar">
+      <div class="booking-field" id="fieldDates" aria-haspopup="dialog">
+        <div class="booking-label">CHECK IN – CHECK OUT</div>
+        <div class="booking-value"><span id="datesValue">Select dates</span><span aria-hidden="true">▾</span></div>
+      </div>
+      <div class="booking-field" id="fieldGuests" aria-haspopup="dialog">
+        <div class="booking-label">GUESTS & ROOMS</div>
+        <div class="booking-value"><span id="guestsValue">2 Adults, 0 Children, 1 Room</span><span aria-hidden="true">▾</span></div>
+      </div>
+      <button class="booking-cta" id="barCta">RATES</button>
+    </div>
+  </div>
+
+  <!-- ===== INTRO (image + text to mirror inspo hero follow-up) ===== -->
+<!-- ===== INTRO SECTION ===== -->
+<section class="container intro-section" id="intro-overview">
+  <div class="intro-content">
+    <div class="intro-text">
+      <div class="intro-eyebrow eyebrow">Welcome to HÔTEL de Montclair</div>
+<h2 class="intro-title">Luxury & Elegance in the Heart of Montclair</h2>
+<p class="intro-lead lead">
+  Experience the charm of Hôtel de Montclair, where modern sophistication meets timeless French tradition. 
+  Indulge in refined accommodations, world-class dining, and bespoke services crafted for unforgettable stays.
+</p>
+
+      <div class="intro-rule rule"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROPERTY DETAILS GRID ===== -->
+<div class="pd-grid-container" id="property-overview">
+  <div class="pd-grid-item">
+    <div class="pd-image-wrapper">
+      <img src="images/feature1.svg" alt="">
+    </div>
+    <div class="pd-text-wrapper">
+      <span>A true Parisian icon</span>
+    </div>
+  </div>
+
+  <div class="pd-grid-item">
+    <a href="https://www.rosewoodhotels.com/en/hotel-de-crillon/accommodation?group=signature-suites" target="_blank">
+      <div class="pd-image-wrapper">
+        <img src="images/feature2.svg" alt="">
+      </div>
+      <div class="pd-text-wrapper">
+        <span>Signature Suites</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="pd-grid-item">
+    <a href="https://www.rosewoodhotels.com/en/hotel-de-crillon/dining" target="_blank">
+      <div class="pd-image-wrapper">
+        <img src="images/feature3.svg" alt="">
+      </div>
+      <div class="pd-text-wrapper">
+        <span>Reinvented French Dining</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="pd-grid-item">
+    <a href="https://www.rosewoodhotels.com/en/hotel-de-crillon/meetings-and-events/capacity-chart/salons" target="_blank">
+      <div class="pd-image-wrapper">
+        <img src="images/feature4.svg" alt="">
+      </div>
+      <div class="pd-text-wrapper">
+        <span>Salons Historiques dedicated to events</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="pd-grid-item">
+    <a href="https://www.rosewoodhotels.com/en/hotel-de-crillon/wellness/spa" target="_blank">
+      <div class="pd-image-wrapper">
+        <img src="images/feature5.svg" alt="">
+      </div>
+      <div class="pd-text-wrapper">
+        <span>Sense, A Rosewood Spa</span>
+      </div>
+    </a>
+  </div>
+</div>
+
+<!-- ===== ACCOMMODATION CAROUSEL ===== -->
+<section class="container rooms-section" id="rooms-overview">
+  <div class="rooms-eyebrow eyebrow">Accommodation</div>
+  <h2 class="rooms-title">Rooms & Suites</h2>
+
+  <div class="rooms-carousel carousel">
+    <button class="rooms-btn car-btn prev" aria-label="Previous">‹</button>
+    <div class="rooms-track track" id="roomsTrack">
+      <article class="rooms-slide slide">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1400&auto=format&fit=crop" alt="Deluxe Room">
+        <div class="rooms-meta meta">
+          <strong>Deluxe Room</strong>
+          <div class="sub">King bed · City view</div>
+        </div>
+      </article>
+      <article class="rooms-slide slide">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1400&auto=format&fit=crop" alt="Premier Suite">
+        <div class="rooms-meta meta">
+          <strong>Premier Suite</strong>
+          <div class="sub">Separate salon</div>
+        </div>
+      </article>
+      <article class="rooms-slide slide">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1400&auto=format&fit=crop" alt="Signature Suite">
+        <div class="rooms-meta meta">
+          <strong>Signature Suite</strong>
+          <div class="sub">Landmark views</div>
+        </div>
+      </article>
+      <article class="rooms-slide slide">
+        <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1400&auto=format&fit=crop" alt="Family Suite">
+        <div class="rooms-meta meta">
+          <strong>Family Suite</strong>
+          <div class="sub">Two bedrooms</div>
+        </div>
+      </article>
+    </div>
+    <button class="rooms-btn car-btn next" aria-label="Next">›</button>
+  </div>
+
+  <div class="rooms-cta view-all-wrap">
+    <a href="accommodations.html" class="view-all-btn">View All Rooms & Suites</a>
+  </div>
+</section>
+
+<!-- ===== DINING MOSAIC ===== -->
+<section class="container dining-section" id="dining-overview">
+  <div class="dining-eyebrow eyebrow">Dining</div>
+  <h2 class="dining-title">Culinary Artistry</h2>
+
+  <div class="dining-mosaic mosaic">
+    <div class="dining-card card">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=1200&auto=format&fit=crop" alt="Signature Restaurant">
+      <div class="dining-cap cap">Restaurant</div>
+    </div>
+    <div class="dining-card card">
+      <img src="https://images.unsplash.com/photo-1527169402691-a0973f0e1f50?q=80&w=1200&auto=format&fit=crop" alt="Luxury Bar">
+      <div class="dining-cap cap">Bar</div>
+    </div>
+    <div class="dining-card card">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop" alt="Charming Café">
+      <div class="dining-cap cap">Café</div>
+    </div>
+  </div>
+
+  <div class="dining-cta view-all-wrap">
+    <a href="dining.html" class="view-all-btn">View All Dining Options</a>
+  </div>
+</section>
+
+
+<!-- ===== SPA ===== -->
+<section class="container spa-section" id="wellness-overview">
+  <div class="spa-split split">
+    <div class="spa-copy">
+<div class="spa-eyebrow eyebrow">Montclair Spa Retreat</div>
+<h2 class="spa-title">Relaxation & Renewal</h2>
+<p class="spa-lead lead">
+  Escape into a sanctuary of calm with holistic treatments, rejuvenating massages, and wellness rituals designed to restore balance to body and mind.
+</p>
+<div class="spa-rule rule"></div>
+<p class="spa-body">
+  From soothing therapies to invigorating wellness journeys, our spa offers a refined haven of serenity inspired by the elegance of Montclair living.
+</p>
+
+      <a href="spa.html" class="spa-btn">Discover Spa Treatments</a>
+    </div>
+    <div class="spa-image">
+      <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1600&auto=format&fit=crop" alt="Spa treatment" />
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFERS CAROUSEL ===== -->
+<section class="container offers-section" id="events-overview">
+  <div class="offers-eyebrow eyebrow">Events</div>
+  <h2 class="offers-title">Exclusive Packages</h2>
+  
+  <div class="offers-carousel carousel">
+    <button class="offers-btn car-btn prev" aria-label="Previous">‹</button>
+    <div class="offers-track track" id="offersTrack">
+      <article class="offers-slide slide">
+        <img src="https://images.unsplash.com/photo-1521337588061-6bf2c2a0b2c1?q=80&w=1400&auto=format&fit=crop" alt="Advance Purchase">
+        <div class="offers-meta meta">
+          <strong>Advance Purchase</strong>
+          <div class="sub">Save when you book early</div>
+        </div>
+      </article>
+      <article class="offers-slide slide">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?q=80&w=1400&auto=format&fit=crop" alt="Weekend Escape">
+        <div class="offers-meta meta">
+          <strong>Weekend Escape</strong>
+          <div class="sub">Breakfast & late checkout</div>
+        </div>
+      </article>
+      <article class="offers-slide slide">
+        <img src="https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?q=80&w=1400&auto=format&fit=crop" alt="Family Moments">
+        <div class="offers-meta meta">
+          <strong>Family Moments</strong>
+          <div class="sub">Second room 50% off</div>
+        </div>
+      </article>
+            <article class="offers-slide slide">
+        <img src="https://images.unsplash.com/photo-1521337588061-6bf2c2a0b2c1?q=80&w=1400&auto=format&fit=crop" alt="Advance Purchase">
+        <div class="offers-meta meta">
+          <strong>Advance Purchase</strong>
+          <div class="sub">Save when you book early</div>
+        </div>
+      </article>
+    </div>
+    <button class="offers-btn car-btn next" aria-label="Next">›</button>
+  </div>
+
+  <div class="offers-cta view-all-wrap">
+    <a href="offers.html" class="view-all-btn">View All Offers</a>
+  </div>
+</section>
+
+<!-- ===== Gallery MOSAIC ===== -->
+<section class="container experiences-section" id="gallery-overview">
+<div class="experiences-eyebrow eyebrow">Gallery</div>
+<h2 class="experiences-title">Discover Hôtel de Montclair</h2>
+
+<div class="experiences-mosaic mosaic">
+  <div class="experiences-card card">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop" alt="Elegant Guest Rooms">
+    <div class="experiences-cap cap">Guest Rooms</div>
+  </div>
+  <div class="experiences-card card">
+    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop" alt="Fine Dining Experience">
+    <div class="experiences-cap cap">Fine Dining</div>
+  </div>
+  <div class="experiences-card card">
+    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop" alt="Spa & Wellness">
+    <div class="experiences-cap cap">Spa & Wellness</div>
+  </div>
+</div>
+
+
+  <!-- View All CTA -->
+  <div class="view-all-wrap">
+    <a href="gallery.html" class="view-all-btn">View All Gallery</a>
+  </div>
+</section>
+
+
+<!-- ===== ABOUT US ===== -->
+<section class="container about-section" id="about-overview">
+  <div class="about-split split">
+    <img src="images/hero.jpg" alt="Elegant hotel lobby with chandelier">
+    <div class="about-copy">
+      <div class="about-eyebrow eyebrow">About Montclair</div>
+      <h2 class="about-title">A Legacy of Elegance</h2>
+      <p class="about-lead lead">
+        Blending timeless architecture with modern sophistication, Hôtel de Montclair offers a rare balance of heritage and contemporary comfort in the heart of Paris.
+      </p>
+      <div class="about-rule rule"></div>
+      <p class="about-body">
+        From world-class dining to personalized guest experiences, every detail reflects our dedication to excellence. Step inside and discover an atmosphere where history and luxury converge seamlessly.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section news" id="newsletter-overview">
+  <div class="newsletter-container container">
+    <div class="newsletter-eyebrow eyebrow">Stay in touch</div>
+    <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+      <input type="email" placeholder="Email address" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="eyebrow" style="color:#d0e2f1">Hôtel de Crillon</div>
+        <p style="margin:8px 0 0">10 Place de la Concorde, 75008 Paris</p>
+        <p style="margin:6px 0 0">+33 (0)1 44 71 15 00</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="#">Rooms & Suites</a>
+        <a href="#">Dining</a>
+        <a href="#">Sense® Spa</a>
+        <a href="#">Offers</a>
+      </div>
+      <div>
+        <strong>Experiences</strong>
+        <a href="#">City Guides</a>
+        <a href="#">Cultural Tours</a>
+        <a href="#">Family</a>
+      </div>
+      <div>
+        <strong>About</strong>
+        <a href="#">Gallery</a>
+        <a href="#">Location</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== DATE RANGE MODAL ===== -->
+  <div class="overlay" id="dateOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dateTitle">
+      <div class="modal-header">
+        <div id="dateTitle">Date Selection</div>
+        <div class="close-x" data-close="dateOverlay" role="button" aria-label="Close">✕</div>
+      </div>
+      <div class="modal-body">
+        <div class="cal-toolbar">
+          <button class="nav-btn" id="prevMonth" aria-label="Previous month">‹</button>
+          <div id="rangeLabel" style="font-weight:700;letter-spacing:.08rem"></div>
+          <button class="nav-btn" id="nextMonth" aria-label="Next month">›</button>
+        </div>
+        <div class="month-wrap" id="monthWrap"></div>
+        <div class="cal-summary" id="calSummary">Pick a check-in then check-out date.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== GUESTS & ROOMS MODAL ===== -->
+  <div class="overlay" id="guestOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="guestTitle">
+      <div class="modal-header">
+        <div id="guestTitle">GUESTS & ROOMS</div>
+        <div class="close-x" data-close="guestOverlay" role="button" aria-label="Close">✕</div>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="input"><span>Adults</span>
+            <select id="adults"></select>
+          </div>
+          <div class="input"><span>Children</span>
+            <select id="children"></select>
+          </div>
+          <div class="input"><span>Rooms</span>
+            <select id="rooms"></select>
+          </div>
+        </div>
+
+        <div id="childrenAges" class="children-ages" style="display:none">
+          <strong style="display:block;margin-bottom:8px">Children Ages</strong>
+          <div class="ages-grid" id="agesGrid"></div>
+        </div>
+
+        <div class="confirm-bar"><button class="btn-confirm" id="confirmGuests">CONFIRM</button></div>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hôtel de Montclair — Check Rates</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Your global stylesheet(s) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container topstrip">
+      <div class="left-tools">
+        <div class="lang-wrap">
+          <select class="lang" aria-label="Language selector">
+            <option selected>English</option>
+            <option>Français</option>
+            <option>简体中文</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="brand" aria-label="Hotel brand">
+        <div class="title">HÔTEL &nbsp;<span class="de">de</span> &nbsp; Montclair</div>
+        <div class="sub">AN ARGENTE BELLE</div>
+        <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+      </div>
+
+      <div class="cta-wrap">
+        <a href="#" class="cta">CHECK<br>RATES</a>
+      </div>
+    </div>
+
+    <div class="subnav-rail">
+      <nav class="container primary" id="primaryNav">
+        <a href="index.html" data-subnav="overview">Overview</a><span class="dot"></span>
+        <a href="accommodations.html" data-subnav="accommodations">Accommodations</a><span class="dot"></span>
+        <a href="dining.html" data-subnav="dining">Dining</a><span class="dot"></span>
+        <a href="wellness.html" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+        <a href="events.html" data-subnav="events">Events</a><span class="dot"></span>
+        <a href="gallery.html" data-subnav="gallery">Gallery</a><span class="dot"></span>
+        <a href="about.html" data-subnav="about">About Us</a>
+      </nav>
+      <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <img src="images/hero.jpg" alt="Check rates hero">
+    <h1 class="hero-title">Check Rates</h1>
+  </div>
+
+  <!-- ===== BOOKING BAR ===== -->
+  <section class="container" style="position:relative">
+    <div class="booking-bar" role="group" aria-label="Booking options">
+      <div class="booking-field" id="fieldDates" aria-haspopup="dialog" aria-controls="dateOverlay">
+        <div class="booking-label">Dates</div>
+        <div class="booking-value">
+          <span id="datesValue">Select dates</span>
+          <span aria-hidden="true">▾</span>
+        </div>
+      </div>
+      <div class="booking-field" id="fieldGuests" aria-haspopup="dialog" aria-controls="guestOverlay">
+        <div class="booking-label">Guests</div>
+        <div class="booking-value">
+          <span id="guestsValue">2 Adults, 0 Children, 1 Room</span>
+          <span aria-hidden="true">▾</span>
+        </div>
+      </div>
+      <button class="booking-cta" id="barCta">Check Rates</button>
+    </div>
+  </section>
+
+  <!-- ===== AVAILABLE ROOMS ===== -->
+  <section class="container accom-section" style="padding-top:120px">
+    <div class="eyebrow">Your stay</div>
+    <h2 class="section-title">Available Rooms & Suites</h2>
+    <p class="section-intro">Refined spaces with Parisian soul. Choose a room, adjust dates/guests, and book.</p>
+
+    <!-- Card 1 -->
+    <article class="room-content">
+      <div class="room-image">
+        <img src="images/rooms/deluxe.jpg" alt="Deluxe Room">
+      </div>
+      <div>
+        <h3 class="room-title">Deluxe Room</h3>
+        <p class="room-desc">King bed ・ City view ・ 35m²</p>
+        <ul class="room-stats">
+          <li><span class="icon">🛏️</span> Sleeps 2</li>
+          <li><span class="icon">🏙️</span> City View</li>
+          <li><span class="icon">📶</span> High-speed Wi-Fi</li>
+        </ul>
+        <p class="rate" style="font-weight:700;margin:.5rem 0 1rem">€250 / night</p>
+        <div class="room-actions">
+          <a href="#" class="btn-book">Book</a>
+          <button class="btn-details" type="button">Details</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="room-content">
+      <div class="room-image">
+        <img src="images/rooms/premier.jpg" alt="Premier Suite">
+      </div>
+      <div>
+        <h3 class="room-title">Premier Suite</h3>
+        <p class="room-desc">Separate salon ・ Landmark view ・ 55m²</p>
+        <ul class="room-stats">
+          <li><span class="icon">🛏️</span> Sleeps 3</li>
+          <li><span class="icon">🏛️</span> Landmark View</li>
+          <li><span class="icon">🛁</span> Marble Bathroom</li>
+        </ul>
+        <p class="rate" style="font-weight:700;margin:.5rem 0 1rem">€400 / night</p>
+        <div class="room-actions">
+          <a href="#" class="btn-book">Book</a>
+          <button class="btn-details" type="button">Details</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="room-content">
+      <div class="room-image">
+        <img src="images/rooms/signature.jpg" alt="Signature Suite">
+      </div>
+      <div>
+        <h3 class="room-title">Signature Suite</h3>
+        <p class="room-desc">Two bedrooms ・ Terrace ・ 95m²</p>
+        <ul class="room-stats">
+          <li><span class="icon">🛏️</span> Sleeps 5</li>
+          <li><span class="icon">🌇</span> Terrace</li>
+          <li><span class="icon">🍾</span> Butler Service</li>
+        </ul>
+        <p class="rate" style="font-weight:700;margin:.5rem 0 1rem">€600 / night</p>
+        <div class="room-actions">
+          <a href="#" class="btn-book">Book</a>
+          <button class="btn-details" type="button">Details</button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter-section news" id="newsletter-overview">
+    <div class="newsletter-container container">
+      <div class="newsletter-eyebrow eyebrow">Stay in touch</div>
+      <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+        <input type="email" placeholder="Email address" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="eyebrow" style="color:#d0e2f1">Hôtel de Montclair</div>
+        <p style="margin:8px 0 0">10 Place de la Concorde, 75008 Paris</p>
+        <p style="margin:6px 0 0">+33 (0)1 44 71 15 00</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="accommodations.html">Rooms & Suites</a>
+        <a href="dining.html">Dining</a>
+        <a href="wellness.html">Sense® Spa</a>
+        <a href="events.html">Offers</a>
+      </div>
+      <div>
+        <strong>About</strong>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+      </div>
+    </div>
+    <div class="container copy">© Your Brand — Educational demo inspired by Hôtel de Crillon.</div>
+  </footer>
+
+  <!-- ===== DATE RANGE MODAL ===== -->
+  <div class="overlay" id="dateOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dateTitle">
+      <div class="modal-header">
+        <div id="dateTitle">Date Selection</div>
+        <div class="close-x" data-close="dateOverlay" role="button" aria-label="Close">✕</div>
+      </div>
+      <div class="modal-body">
+        <div class="cal-toolbar">
+          <button class="nav-btn" id="prevMonth" aria-label="Previous month">‹</button>
+          <div id="rangeLabel" style="font-weight:700;letter-spacing:.08rem"></div>
+          <button class="nav-btn" id="nextMonth" aria-label="Next month">›</button>
+        </div>
+        <div class="month-wrap" id="monthWrap"></div>
+        <div class="cal-summary" id="calSummary">Pick a check-in then check-out date.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== GUESTS & ROOMS MODAL ===== -->
+  <div class="overlay" id="guestOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="guestTitle">
+      <div class="modal-header">
+        <div id="guestTitle">Guests & Rooms</div>
+        <div class="close-x" data-close="guestOverlay" role="button" aria-label="Close">✕</div>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="input"><span>Adults</span><select id="adults"></select></div>
+          <div class="input"><span>Children</span><select id="children"></select></div>
+          <div class="input"><span>Rooms</span><select id="rooms"></select></div>
+        </div>
+        <div class="children-ages" id="childrenAges" style="display:none">
+          <div style="font-weight:700;margin-bottom:8px">Children’s Ages</div>
+          <div class="ages-grid" id="agesGrid"></div>
+        </div>
+        <div class="confirm-bar">
+          <button class="btn-confirm" id="confirmGuests" type="button">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== UNIVERSAL DETAILS MODAL ===== -->
+  <div id="modal-overlay" class="modal-overlay" aria-hidden="true" style="display:none">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h3 id="modalTitle" class="modal-title">Details</h3>
+      <div class="modal-gallery"></div>
+      <ul class="modal-stats"></ul>
+      <p class="modal-desc"></p>
+      <button class="slide-toggle" data-target="#amenitiesPanel" style="margin-top:8px">Amenities</button>
+      <div id="amenitiesPanel" class="slide-panel" style="display:none">
+        <p style="margin:10px 0 0">Luxurious linen, bespoke bath amenities, curated minibar, nightly turndown.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- Page-scoped tweaks (kept tiny; uses your variables) -->
+  <style>
+    .room-content { display:grid; grid-template-columns: 1fr 1fr; gap:2rem; align-items:center; margin-bottom:3rem; }
+    .room-image { height: 320px; overflow:hidden; border-radius: 8px; }
+    .room-image img { width:100%; height:100%; object-fit:cover; display:block; }
+    @media (max-width: 900px){ .room-content{ grid-template-columns: 1fr; } }
+  </style>
+</body>
+</html>

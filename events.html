@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hôtel - Events</title>
+
+<!-- Luxury fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/events.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <div class="container topstrip">
+    <div class="left-tools">
+      <div class="lang-wrap">
+        <select class="lang" aria-label="Language selector">
+          <option selected>English</option>
+          <option>Français</option>
+          <option>简体中文</option>
+        </select>
+      </div>
+    </div>
+    <div class="brand" aria-label="Hotel brand">
+      <div class="title">HÔTEL &nbsp;<span class="de">de </span> &nbsp; Montclair</div>
+      <div class="sub">AN ARGENTE BELLE</div>
+      <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+    </div>
+    <div class="cta-wrap"><a href="#" class="cta">CHECK<br>RATES</a></div>
+  </div>
+
+  <div class="subnav-rail">
+    <nav class="container primary" id="primaryNav">
+      <a href="#" data-subnav="overview" class="active">Overview</a><span class="dot"></span>
+      <a href="#" data-subnav="accommodations">Accommodations</a><span class="dot"></span>
+      <a href="#" data-subnav="dining">Dining</a><span class="dot"></span>
+      <a href="#" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+      <a href="#" data-subnav="events">Events</a><span class="dot"></span>
+      <a href="#" data-subnav="gallery">Gallery</a><span class="dot"></span>
+      <a href="#" data-subnav="about">About Us</a>
+    </nav>
+    <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <img src="images/hero.jpg" alt="Events">
+  <h2 class="hero-title">Events</h2>
+  <div class="booking-bar">
+    <div class="booking-field" id="fieldDates" aria-haspopup="dialog">
+      <div class="booking-label">CHECK IN – CHECK OUT</div>
+      <div class="booking-value"><span id="datesValue">Select dates</span><span aria-hidden="true">▾</span></div>
+    </div>
+    <div class="booking-field" id="fieldGuests" aria-haspopup="dialog">
+      <div class="booking-label">GUESTS & ROOMS</div>
+      <div class="booking-value"><span id="guestsValue">2 Adults, 0 Children, 1 Room</span><span aria-hidden="true">▾</span></div>
+    </div>
+    <button class="booking-cta" id="barCta">CHECK RATES</button>
+  </div>
+</div>
+
+
+<!-- ===== WEDDING PACKAGES ===== -->
+<section id="wedding-packages" class="events-section container">
+  <h2 class="section-title">Wedding Packages</h2>
+  <p class="section-intro">
+    Celebrate your special day with elegance in our timeless venues, tailored packages, and exceptional service.
+  </p>
+
+  <article class="events-content" data-events-id="wedding-packages">
+    <div class="events-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Wedding Hall" class="active" data-index="0">
+        <img src="images/junior.jpg" alt="Wedding Reception" data-index="1">
+        <img src="images/exec.jpg" alt="Wedding Setup" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="events-info">
+      <h3 class="events-title">Grand Wedding Celebrations</h3>
+      <p class="events-desc">
+        Choose from our curated wedding packages that include venue styling, gourmet dining, and full event coordination.
+      </p>
+      <ul class="events-stats">
+        <li>Capacity: Up to 400 Guests</li>
+        <li>Services: Catering, Decoration, AV System</li>
+      </ul>
+      <div class="events-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== CONFERENCE ROOM ===== -->
+<section id="conference-room" class="events-section container">
+  <h2 class="section-title">Conference Room</h2>
+  <p class="section-intro">
+    Host productive meetings and conferences in our modern, fully equipped spaces designed for business success.
+  </p>
+
+  <article class="events-content" data-events-id="conference-room">
+    <div class="events-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Conference Room" class="active" data-index="0">
+        <img src="images/exec.jpg" alt="Board Meeting" data-index="1">
+        <img src="images/junior.jpg" alt="Presentation Hall" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="events-info">
+      <h3 class="events-title">Executive Meetings</h3>
+      <p class="events-desc">
+        Our conference rooms feature high-speed internet, state-of-the-art AV systems, and on-site catering.
+      </p>
+      <ul class="events-stats">
+        <li>Capacity: 50–200 Guests</li>
+        <li>Equipment: Projectors, Audio System</li>
+      </ul>
+      <div class="events-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== BANQUET HALL ===== -->
+<section id="banquet-hall" class="events-section container">
+  <h2 class="section-title">Banquet Hall</h2>
+  <p class="section-intro">
+    From gala dinners to grand receptions, our banquet hall sets the stage for memorable celebrations.
+  </p>
+
+  <article class="events-content" data-events-id="banquet-hall">
+    <div class="events-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Banquet Setup" class="active" data-index="0">
+        <img src="images/exec.jpg" alt="Dinner Service" data-index="1">
+        <img src="images/junior.jpg" alt="Stage Setup" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="events-info">
+      <h3 class="events-title">Elegant Banquets</h3>
+      <p class="events-desc">
+        Perfect for large gatherings with bespoke menus, live entertainment options, and professional staff.
+      </p>
+      <ul class="events-stats">
+        <li>Capacity: Up to 300 Guests</li>
+        <li>Customizable Layouts</li>
+      </ul>
+      <div class="events-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== EVENT PLANNING ===== -->
+<section id="event-planning" class="events-section container">
+  <h2 class="section-title">Event Planning Services</h2>
+  <p class="section-intro">
+    Our professional event planners handle every detail — from concept to execution — ensuring a flawless experience.
+  </p>
+
+  <article class="events-content" data-events-id="event-planning">
+    <div class="events-gallery">
+      <div class="main-image">
+        <img src="images/exec.jpg" alt="Event Planner" class="active" data-index="0">
+        <img src="images/events/planning2.jpg" alt="Team Coordination" data-index="1">
+        <img src="images/events/planning3.jpg" alt="Styled Event" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="events-info">
+      <h3 class="events-title">Expert Planning</h3>
+      <p class="events-desc">
+        Whether it’s a wedding, corporate meeting, or gala, our team brings creativity and precision to every event.
+      </p>
+      <ul class="events-stats">
+        <li>Services: Full Coordination</li>
+        <li>Personalized Packages</li>
+      </ul>
+      <div class="events-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== EVENTS TEAM SECTION ===== -->
+<section id="events-team" class="events-section container">
+  <h2 class="section-title">Meet Our Events Team</h2>
+  <p class="section-intro">
+    Our dedicated events professionals ensure every celebration is seamlessly executed with elegance and care.
+  </p>
+
+  <div class="team-grid">
+    <article class="team-member">
+      <div class="team-photo"><img src="images/events/team1.jpg" alt="Event Planner"></div>
+      <div class="events-info">
+        <h3 class="team-name">Amélie Dubois</h3>
+        <p class="team-role">Head Event Planner</p>
+        <p class="events-desc">Amélie specializes in luxury weddings and gala events, managing everything from concept to execution.</p>
+      </div>
+    </article>
+
+    <article class="team-member">
+      <div class="team-photo"><img src="images/events/team2.jpg" alt="Conference Coordinator"></div>
+      <div class="events-info">
+        <h3 class="team-name">David Lambert</h3>
+        <p class="team-role">Conference Coordinator</p>
+        <p class="events-desc">David ensures seamless corporate events with precise logistics and professional service.</p>
+      </div>
+    </article>
+
+    <article class="team-member">
+      <div class="team-photo"><img src="images/events/team3.jpg" alt="Banquet Manager"></div>
+      <div class="events-info">
+        <h3 class="team-name">Sofia Moretti</h3>
+        <p class="team-role">Banquet Manager</p>
+        <p class="events-desc">Sofia designs bespoke banquet layouts and works closely with the culinary team for tailored menus.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section news" id="newsletter-events">
+  <div class="newsletter-container container">
+    <div class="newsletter-eyebrow eyebrow">Stay in touch</div>
+    <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+      <input type="email" placeholder="Email address" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- UNIVERSAL DETAILS MODAL -->
+<div id="modal-overlay" class="modal-overlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" aria-label="Close">×</button>
+    <h3 id="modalTitle" class="modal-title">Details</h3>
+    <div class="modal-gallery"></div>
+    <ul class="modal-stats"></ul>
+    <p class="modal-desc"></p>
+  </div>
+</div>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container foot">
+    <div>
+      <div class="eyebrow">Luxury Hôtel de Montclair</div>
+      <p>&copy; 2025 Hôtel de Montclair. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

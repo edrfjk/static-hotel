@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hôtel</title>
+
+<!-- Luxury fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/accommo.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <div class="container topstrip">
+    <div class="left-tools">
+      <div class="lang-wrap">
+        <select class="lang" aria-label="Language selector">
+          <option selected>English</option>
+          <option>Français</option>
+          <option>简体中文</option>
+        </select>
+      </div>
+    </div>
+    <div class="brand" aria-label="Hotel brand">
+      <div class="title">HÔTEL &nbsp;<span class="de">de </span> &nbsp; Montclair</div>
+      <div class="sub">AN ARGENTE BELLE</div>
+      <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+    </div>
+    <div class="cta-wrap"><a href="#" class="cta">CHECK<br>RATES</a></div>
+  </div>
+
+  <div class="subnav-rail">
+    <nav class="container primary" id="primaryNav">
+      <a href="#" data-subnav="overview">Overview</a><span class="dot"></span>
+      <a href="#" data-subnav="accommodations" class="active">Accommodations</a><span class="dot"></span>
+      <a href="#" data-subnav="dining">Dining</a><span class="dot"></span>
+      <a href="#" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+      <a href="#" data-subnav="events">Events</a><span class="dot"></span>
+      <a href="#" data-subnav="gallery">Gallery</a><span class="dot"></span>
+      <a href="#" data-subnav="about">About Us</a>
+    </nav>
+    <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+  </div>
+</header>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <img src="images/accommo.webp" alt="Hotel">
+    <h2 class="hero-title">Accommodations</h2>
+    <div class="booking-bar">
+      <div class="booking-field" id="fieldDates" aria-haspopup="dialog">
+        <div class="booking-label">CHECK IN – CHECK OUT</div>
+        <div class="booking-value"><span id="datesValue">Select dates</span><span aria-hidden="true">▾</span></div>
+      </div>
+      <div class="booking-field" id="fieldGuests" aria-haspopup="dialog">
+        <div class="booking-label">GUESTS & ROOMS</div>
+        <div class="booking-value"><span id="guestsValue">2 Adults, 0 Children, 1 Room</span><span aria-hidden="true">▾</span></div>
+      </div>
+      <button class="booking-cta" id="barCta">CHECK RATES</button>
+    </div>
+  </div>
+
+
+<!-- ===== ACCOMMODATIONS INTRO ===== -->
+<section class="container intro-section" id="accomo-intro">
+  <div class="intro-content">
+    <div class="intro-text">
+      <h2 class="intro-title">Elegant Parisian Retreats</h2>
+      <p class="section-intro">
+        Hôtel de Montclair presents 78 rooms, 36 suites, and 10 signature suites—each blending 
+        contemporary refinement with the grandeur of Parisian heritage. From bespoke furnishings 
+        to curated antiques, every detail is designed for comfort and sophistication.
+      </p>
+      
+      <div class="intro-rule rule"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DELUXE ROOMS SECTION ===== -->
+<section id="deluxe-room" class="accom-section container">
+  <h2 class="section-title">Deluxe Rooms</h2>
+  <p class="section-intro">
+    Offering a refined, residentially styled environment and exquisite attention to detail, 
+    our Deluxe Rooms feature bespoke furnishings, custom artwork, and spacious marble bathrooms. 
+    Perfect for guests seeking Parisian charm blended with modern comfort.
+  </p>
+
+  <!-- Room 1 -->
+  <article class="room-content" data-room-id="deluxe-courtyard">
+    <div class="room-gallery">
+      <div class="main-image">
+        <!-- Multiple images (only first has "active") -->
+        <img src="images/deluxe.jpg" alt="Deluxe Courtyard Room" class="active" data-index="0" />
+        <img src="images/accommo2.webp" alt="Deluxe Courtyard View" data-index="1" />
+        <img src="images/accommo3.webp" alt="Deluxe Courtyard Bathroom" data-index="2" />
+
+        <!-- Navigation Arrows -->
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="room-info">
+      <h3 class="room-title">Deluxe Courtyard Room</h3>
+      <p class="room-desc">
+        Refined room offering a king or queen bed with courtyard views. 
+        Designed with bespoke furnishings and a spacious marble bathroom.
+      </p>
+      <ul class="room-stats">
+        <li data-stat="size">
+          <img src="images/area.svg" alt="" class="icon">
+          <span class="value">340 ft² / 32 m²</span>
+        </li>
+        <li data-stat="beds">
+          <img src="images/bed_02.svg" alt="" class="icon">
+          <span class="value">1 Bed</span>
+        </li>
+        <li data-stat="guests">
+          <img src="images/guests.svg" alt="" class="icon">
+          <span class="value">Up to 2 Guests</span>
+        </li>
+      </ul>
+      <div class="room-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+
+
+
+<!-- ===== EXECUTIVE ROOMS SECTION ===== -->
+<section id="executive-room" class="accom-section container">
+  <h2 class="section-title">Executive Rooms</h2>
+  <p class="section-intro">
+    Combining timeless Parisian elegance with contemporary comfort, our Executive Rooms 
+    feature refined interiors, bespoke furnishings, and enhanced space. Ideal for discerning 
+    travelers who seek both sophistication and relaxation.
+  </p>
+
+  <!-- Room 1 -->
+  <article class="room-content" data-room-id="executive-classic">
+    <div class="room-gallery">
+      <div class="main-image">
+        <!-- Multiple images (ready for admin upload) -->
+        <img src="images/exec.jpg" alt="Executive Classic Room" class="active" data-index="0" />
+        <img src="images/accommo.webp" alt="Executive Room View" data-index="1" />
+        <img src="images/hero.jpg" alt="Executive Room Bathroom" data-index="2" />
+
+        <!-- Navigation Arrows -->
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="room-info">
+      <h3 class="room-title">Executive Classic Room</h3>
+      <p class="room-desc">
+        Elegant room offering a king or queen bed and views of the courtyard or 
+        Rue Boissy d’Anglas. Designed with custom artwork, warm lighting, and 
+        luxurious marble bathrooms.
+      </p>
+      <ul class="room-stats">
+        <li data-stat="size">
+          <img src="images/area.svg" alt="" class="icon">
+          <span class="value">365 ft² / 35 m²</span>
+        </li>
+        <li data-stat="beds">
+          <img src="images/bed_02.svg" alt="" class="icon">
+          <span class="value">1 Bed</span>
+        </li>
+        <li data-stat="guests">
+          <img src="images/guests.svg" alt="" class="icon">
+          <span class="value">Up to 2 Guests</span>
+        </li>
+      </ul>
+      <div class="room-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+
+<!-- ===== JUNIOR SUITES SECTION ===== -->
+<section id="junior-suite" class="accom-section container">
+  <h2 class="section-title">Junior Suites</h2>
+  <p class="section-intro">
+    Spacious and elegantly appointed, our Junior Suites feature a refined Parisian atmosphere, 
+    complete with a living area, luxurious furnishings, and charming views. Perfect for guests 
+    who desire both comfort and style in the heart of Montclair.
+  </p>
+
+  <!-- Suite 1 -->
+  <article class="room-content" data-room-id="junior-suite">
+    <div class="room-gallery">
+      <div class="main-image">
+        <!-- Multiple images ready for dynamic admin upload -->
+        <img src="images/junior.jpg" alt="Junior Suite" class="active" data-index="0" />
+        <img src="images/suites/junior-suite2.jpg" alt="Junior Suite Living Area" data-index="1" />
+        <img src="images/suites/junior-suite3.jpg" alt="Junior Suite Bathroom" data-index="2" />
+
+        <!-- Navigation arrows -->
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="room-info">
+      <h3 class="room-title">Junior Suite</h3>
+      <p class="room-desc">
+        Spacious suite with a living room area and elegant Parisian style. 
+        Features a king-size bed or twin beds, and courtyard or street views.
+      </p>
+      <ul class="room-stats">
+        <li data-stat="size">
+          <img src="images/area.svg" alt="" class="icon">
+          <span class="value">484 ft² / 45 m²</span>
+        </li>
+        <li data-stat="beds">
+          <img src="images/bed_02.svg" alt="" class="icon">
+          <span class="value">1 Bed + optional extra</span>
+        </li>
+        <li data-stat="guests">
+          <img src="images/guests.svg" alt="" class="icon">
+          <span class="value">2–3 Guests</span>
+        </li>
+      </ul>
+      <div class="room-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+
+
+<!-- ===== PRESIDENTIAL SUITE SECTION ===== -->
+<section id="presidential-suite" class="accom-section container">
+  <h2 class="section-title">Presidential Suite</h2>
+  <p class="section-intro">
+    The pinnacle of sophistication, our Presidential Suite is a palatial retreat 
+    designed for those who seek grandeur and absolute privacy. With expansive 
+    interiors, timeless Montclair charm, and panoramic city views, this suite 
+    embodies the essence of luxury living.
+  </p>
+
+  <!-- Suite -->
+  <article class="room-content" data-room-id="presidential-suite">
+    <div class="room-gallery">
+      <div class="main-image">
+        <!-- Multiple images ready for dynamic upload -->
+        <img src="images/pres.webp" alt="Presidential Suite" class="active" data-index="0" />
+        <img src="images/suites/presidential-suite2.jpg" alt="Presidential Suite Living Area" data-index="1" />
+        <img src="images/suites/presidential-suite3.jpg" alt="Presidential Suite Bathroom" data-index="2" />
+
+        <!-- Navigation arrows -->
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="room-info">
+      <h3 class="room-title">Presidential Suite</h3>
+      <p class="room-desc">
+        A palatial retreat offering unmatched elegance, with grand interiors, 
+        signature Montclair charm, and panoramic Parisian views.
+      </p>
+      <ul class="room-stats">
+        <li data-stat="size">
+          <img src="images/area.svg" alt="" class="icon">
+          <span class="value">775 ft² / 72 m²</span>
+        </li>
+        <li data-stat="beds">
+          <img src="images/bed_02.svg" alt="" class="icon">
+          <span class="value">1 Bed + optional extra</span>
+        </li>
+        <li data-stat="guests">
+          <img src="images/guests.svg" alt="" class="icon">
+          <span class="value">2–3 Guests</span>
+        </li>
+      </ul>
+      <div class="room-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+<!-- ===== FAMILY ROOMS SECTION ===== -->
+<section id="family-room" class="accom-section container">
+  <h2 class="section-title">Family Rooms</h2>
+  <p class="section-intro">
+    Designed with comfort and flexibility in mind, our Family Rooms offer spacious layouts, 
+    multiple bedding options, and a welcoming Parisian atmosphere. Ideal for families seeking 
+    a warm and refined stay together.
+  </p>
+
+  <!-- Family Room -->
+  <article class="room-content" data-room-id="family-room">
+    <div class="room-gallery">
+      <div class="main-image">
+        <!-- Multiple images ready for dynamic upload -->
+        <img src="images/family.webp" alt="Family Room" class="active" data-index="0" />
+        <img src="images/rooms/family-room2.jpg" alt="Family Room Alternate View" data-index="1" />
+        <img src="images/rooms/family-room3.jpg" alt="Family Room Bathroom" data-index="2" />
+
+        <!-- Navigation arrows -->
+        <button class="gallery-nav prev" aria-label="Previous image">‹</button>
+        <button class="gallery-nav next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <div class="room-info">
+      <h3 class="room-title">Family Room</h3>
+      <p class="room-desc">
+        Comfortable and spacious accommodation ideal for families, featuring 
+        multiple bedding options and a welcoming Parisian atmosphere.
+      </p>
+      <ul class="room-stats">
+        <li data-stat="size">
+          <img src="images/area.svg" alt="" class="icon">
+          <span class="value">452 ft² / 42 m²</span>
+        </li>
+        <li data-stat="beds">
+          <img src="images/bed_02.svg" alt="" class="icon">
+          <span class="value">1 Bed + 1 Extra</span>
+        </li>
+        <li data-stat="guests">
+          <img src="images/guests.svg" alt="" class="icon">
+          <span class="value">Up to 3 Guests</span>
+        </li>
+      </ul>
+      <div class="room-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section news" id="newsletter-overview">
+  <div class="newsletter-container container">
+    <div class="newsletter-eyebrow eyebrow">Stay in touch</div>
+    <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+      <input type="email" placeholder="Email address" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="eyebrow" style="color:#d0e2f1">Hôtel de Crillon</div>
+        <p style="margin:8px 0 0">10 Place de la Concorde, 75008 Paris</p>
+        <p style="margin:6px 0 0">+33 (0)1 44 71 15 00</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="#">Rooms & Suites</a>
+        <a href="#">Dining</a>
+        <a href="#">Sense® Spa</a>
+        <a href="#">Offers</a>
+      </div>
+      <div>
+        <strong>Experiences</strong>
+        <a href="#">City Guides</a>
+        <a href="#">Cultural Tours</a>
+        <a href="#">Family</a>
+      </div>
+      <div>
+        <strong>About</strong>
+        <a href="#">Gallery</a>
+        <a href="#">Location</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="container copy">© Your Brand — Educational demo inspired by Hôtel de Crillon.</div>
+  </footer>
+
+  <!-- ===== DATE RANGE MODAL ===== -->
+  <div class="overlay" id="dateOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dateTitle">
+      <div class="modal-header">
+        <div id="dateTitle">Date Selection</div>
+        <div class="close-x" data-close="dateOverlay" role="button" aria-label="Close">✕</div>
+      </div>
+      <div class="modal-body">
+        <div class="cal-toolbar">
+          <button class="nav-btn" id="prevMonth" aria-label="Previous month">‹</button>
+          <div id="rangeLabel" style="font-weight:700;letter-spacing:.08rem"></div>
+          <button class="nav-btn" id="nextMonth" aria-label="Next month">›</button>
+        </div>
+        <div class="month-wrap" id="monthWrap"></div>
+        <div class="cal-summary" id="calSummary">Pick a check-in then check-out date.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== GUESTS & ROOMS MODAL ===== -->
+  <div class="overlay" id="guestOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="guestTitle">
+      <div class="modal-header">
+        <div id="guestTitle">GUESTS & ROOMS</div>
+        <div class="close-x" data-close="guestOverlay" role="button" aria-label="Close">✕</div>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="input"><span>Adults</span>
+            <select id="adults"></select>
+          </div>
+          <div class="input"><span>Children</span>
+            <select id="children"></select>
+          </div>
+          <div class="input"><span>Rooms</span>
+            <select id="rooms"></select>
+          </div>
+        </div>
+
+        <div id="childrenAges" class="children-ages" style="display:none">
+          <strong style="display:block;margin-bottom:8px">Children Ages</strong>
+          <div class="ages-grid" id="agesGrid"></div>
+        </div>
+
+        <div class="confirm-bar"><button class="btn-confirm" id="confirmGuests">CONFIRM</button></div>
+      </div>
+    </div>
+  </div>
+
+<!-- UNIVERSAL MODAL -->
+<div id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close">&times;</button>
+    <div class="modal-room">
+      <!-- Room Title -->
+      <h2 class="modal-title"></h2>
+      
+      <!-- Room Gallery -->
+      <div class="modal-gallery"></div>
+      
+      <!-- Room Description -->
+      <p class="modal-desc"></p>
+      
+      <!-- Room Stats -->
+      <ul class="modal-stats"></ul>
+      
+      <!-- Collapsible Sections -->
+      <div class="collapsible-section">
+        <button class="collapsible-btn">Services & Amenities</button>
+        <div class="collapsible-content"></div>
+      </div>
+      <div class="collapsible-section">
+        <button class="collapsible-btn">Terms & Conditions</button>
+        <div class="collapsible-content"></div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="modal-actions">
+        <button class="modal-btn primary">Book Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

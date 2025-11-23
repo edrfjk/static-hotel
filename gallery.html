@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hôtel de Montclair — Gallery</title>
+
+  <!-- Luxury fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Gallery styles -->
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== (use your site’s header; this matches your classes) -->
+  <header class="navbar">
+    <div class="container topstrip">
+      <div class="left-tools">
+        <div class="lang-wrap">
+          <select class="lang" aria-label="Language selector">
+            <option selected>English</option>
+            <option>Français</option>
+            <option>简体中文</option>
+          </select>
+        </div>
+      </div>
+      <div class="brand" aria-label="Hotel brand">
+        <div class="title">HÔTEL &nbsp;<span class="de">de </span> &nbsp; Montclair</div>
+        <div class="sub">AN ARGENTE BELLE</div>
+        <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+      </div>
+      <div class="cta-wrap"><a href="#" class="cta">CHECK<br>RATES</a></div>
+    </div>
+
+    <div class="subnav-rail">
+      <nav class="container primary" id="primaryNav">
+        <a href="index.html" data-subnav="overview">Overview</a><span class="dot"></span>
+        <a href="accommodations.html" data-subnav="accommodations">Accommodations</a><span class="dot"></span>
+        <a href="dining.html" data-subnav="dining">Dining</a><span class="dot"></span>
+        <a href="wellness.html" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+        <a href="events.html" data-subnav="events">Events</a><span class="dot"></span>
+        <a href="gallery.html" class="active" data-subnav="gallery">Gallery</a><span class="dot"></span>
+        <a href="about.html" data-subnav="about">About Us</a>
+      </nav>
+      <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <img src="images/hero.jpg" alt="Hotel gallery hero image">
+    <h1 class="hero-title">Gallery</h1>
+  </div>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="gallery-section container">
+    <h2 class="section-title">Our Gallery</h2>
+    <p class="section-intro">Explore the beauty of our hotel, rooms, dining, events, and wellness facilities.</p>
+
+    <!-- Filter chips -->
+    <div class="gallery-tabs" aria-label="Filter gallery">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="hotel">Hotel</button>
+      <button class="chip" data-filter="rooms">Rooms</button>
+      <button class="chip" data-filter="dining">Dining</button>
+      <button class="chip" data-filter="events">Events</button>
+      <button class="chip" data-filter="wellness">Wellness</button>
+    </div>
+
+    <!-- Staggered grid -->
+    <div class="gallery-grid luxe-grid">
+
+      <!-- HOTEL -->
+      <figure class="gallery-item span-col2" data-cat="hotel">
+        <img src="images/deluxe.jpg" alt="Hotel Exterior" loading="lazy">
+        <figcaption>Hotel Exterior</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="hotel">
+        <img src="images/deluxe.jpg" alt="Lobby" loading="lazy">
+        <figcaption>Lobby</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="hotel">
+        <img src="images/deluxe.jpg" alt="Facade" loading="lazy">
+        <figcaption>Facade</figcaption>
+      </figure>
+
+      <figure class="gallery-item span-row2" data-cat="hotel">
+        <img src="images/deluxe.jpg" alt="Courtyard" loading="lazy">
+        <figcaption>Courtyard</figcaption>
+      </figure>
+
+      <!-- ROOMS -->
+      <figure class="gallery-item" data-cat="rooms">
+        <img src="images/deluxe.jpg" alt="Luxury Room" loading="lazy">
+        <figcaption>Luxury Room</figcaption>
+      </figure>
+
+      <figure class="gallery-item span-2x2" data-cat="rooms">
+        <img src="images/deluxe.jpg" alt="Guest Room" loading="lazy">
+        <figcaption>Guest Room</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="rooms">
+        <img src="images/deluxe.jpg" alt="Suite Interior" loading="lazy">
+        <figcaption>Suite Interior</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="rooms">
+        <img src="images/deluxe.jpg" alt="Bedroom View" loading="lazy">
+        <figcaption>Bedroom View</figcaption>
+      </figure>
+
+      <!-- DINING -->
+      <figure class="gallery-item" data-cat="dining">
+        <img src="images/deluxe.jpg" alt="Restaurant Interior" loading="lazy">
+        <figcaption>Restaurant Interior</figcaption>
+      </figure>
+
+      <figure class="gallery-item span-col2" data-cat="dining">
+        <img src="images/deluxe.jpg" alt="Fine Dining" loading="lazy">
+        <figcaption>Fine Dining</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="dining">
+        <img src="images/deluxe.jpg" alt="Gourmet Dish" loading="lazy">
+        <figcaption>Gourmet Dish</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="dining">
+        <img src="images/deluxe.jpg" alt="Buffet Setup" loading="lazy">
+        <figcaption>Buffet Setup</figcaption>
+      </figure>
+
+      <!-- EVENTS -->
+      <figure class="gallery-item" data-cat="events">
+        <img src="images/deluxe.jpg" alt="Wedding Setup" loading="lazy">
+        <figcaption>Wedding Setup</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="events">
+        <img src="images/deluxe.jpg" alt="Conference Hall" loading="lazy">
+        <figcaption>Conference Hall</figcaption>
+      </figure>
+
+      <figure class="gallery-item span-row2" data-cat="events">
+        <img src="images/deluxe.jpg" alt="Banquet Setup" loading="lazy">
+        <figcaption>Banquet Setup</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="events">
+        <img src="images/deluxe.jpg" alt="Outdoor Event" loading="lazy">
+        <figcaption>Outdoor Event</figcaption>
+      </figure>
+
+      <!-- WELLNESS -->
+      <figure class="gallery-item" data-cat="wellness">
+        <img src="images/deluxe.jpg" alt="Spa Room" loading="lazy">
+        <figcaption>Spa Room</figcaption>
+      </figure>
+
+      <figure class="gallery-item span-col2" data-cat="wellness">
+        <img src="images/deluxe.jpg" alt="Sauna" loading="lazy">
+        <figcaption>Sauna</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="wellness">
+        <img src="images/deluxe.jpg" alt="Swimming Pool" loading="lazy">
+        <figcaption>Swimming Pool</figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-cat="wellness">
+        <img src="images/deluxe.jpg" alt="Fitness Area" loading="lazy">
+        <figcaption>Fitness Area</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image preview">
+    <button class="lb-btn prev" aria-label="Previous image">‹</button>
+    <figure class="lb-stage">
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+      <div class="lb-count" id="lightbox-count"></div>
+    </figure>
+    <button class="lb-btn next" aria-label="Next image">›</button>
+    <button class="close" id="lightbox-close" aria-label="Close">×</button>
+  </div>
+
+  <!-- Gallery JS -->
+  <script src="script.js"></script>
+  <script>
+  (function(){
+  // Elements
+  const chips = document.querySelectorAll('.gallery-tabs .chip');
+  const items = Array.from(document.querySelectorAll('.gallery-item'));
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbCap = document.getElementById('lightbox-cap');
+  const lbCount = document.getElementById('lightbox-count');
+  const btnPrev = lb?.querySelector('.prev');
+  const btnNext = lb?.querySelector('.next');
+  const btnClose = document.getElementById('lightbox-close');
+
+  // --- Filter chips
+  chips.forEach(chip => chip.addEventListener('click', () => {
+    chips.forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    const filter = chip.dataset.filter;
+    items.forEach(el => {
+      const show = (filter === 'all') || el.dataset.cat === filter;
+      el.style.display = show ? '' : 'none';
+    });
+  }));
+
+  // --- Lightbox helpers
+  let current = -1;
+  const visibleItems = () => items.filter(el => el.style.display !== 'none');
+
+  function openAt(index){
+    const list = visibleItems();
+    if (!list.length) return;
+    current = (index + list.length) % list.length;
+    const fig = list[current];
+    const img = fig.querySelector('img');
+    const cap = fig.querySelector('figcaption')?.textContent || '';
+    lbImg.src = img.src;
+    lbImg.alt = img.alt || cap || 'Gallery image';
+    lbCap.textContent = cap;
+    lbCount.textContent = `${current+1} / ${list.length}`;
+    lb.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLB(){
+    lb.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+
+  // Open lightbox on item click
+  items.forEach((fig) => {
+    fig.addEventListener('click', () => {
+      const list = visibleItems();
+      const startIdx = list.indexOf(fig);
+      openAt(startIdx);
+    });
+  });
+
+  // Controls
+  btnPrev?.addEventListener('click', () => openAt(current - 1));
+  btnNext?.addEventListener('click', () => openAt(current + 1));
+  btnClose?.addEventListener('click', closeLB);
+  lb?.addEventListener('click', (e) => { if (e.target === lb) closeLB(); });
+
+  // Keyboard navigation
+  window.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('show')) return;
+    if (e.key === 'Escape') closeLB();
+    if (e.key === 'ArrowLeft') openAt(current - 1);
+    if (e.key === 'ArrowRight') openAt(current + 1);
+  });
+})();
+
+    </script>
+</body>
+</html>

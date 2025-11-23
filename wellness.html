@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hôtel - Wellness & Spa</title>
+
+<!-- Luxury fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/wellness.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <div class="container topstrip">
+    <div class="left-tools">
+      <div class="lang-wrap">
+        <select class="lang" aria-label="Language selector">
+          <option selected>English</option>
+          <option>Français</option>
+          <option>简体中文</option>
+        </select>
+      </div>
+    </div>
+    <div class="brand" aria-label="Hotel brand">
+      <div class="title">HÔTEL &nbsp;<span class="de">de </span> &nbsp; Montclair</div>
+      <div class="sub">AN ARGENTE BELLE</div>
+      <div class="sub" style="font-size:.64rem;opacity:.7;letter-spacing:.28rem;margin-top:.2rem">COLLECTION</div>
+    </div>
+    <div class="cta-wrap"><a href="#" class="cta">CHECK<br>RATES</a></div>
+  </div>
+
+  <div class="subnav-rail">
+    <nav class="container primary" id="primaryNav">
+      <a href="#" data-subnav="overview" class="active">Overview</a><span class="dot"></span>
+      <a href="#" data-subnav="accommodations">Accommodations</a><span class="dot"></span>
+      <a href="#" data-subnav="dining">Dining</a><span class="dot"></span>
+      <a href="#" data-subnav="wellness">Wellness & Spa</a><span class="dot"></span>
+      <a href="#" data-subnav="events">Events</a><span class="dot"></span>
+      <a href="#" data-subnav="gallery">Gallery</a><span class="dot"></span>
+      <a href="#" data-subnav="about">About Us</a>
+    </nav>
+    <div class="subnav" id="subnav"><div class="subnav-inner" id="subnavInner"></div></div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <img src="images/hero.jpg" alt="Wellness & Spa">
+  <h2 class="hero-title">Wellness & Spa</h2>
+  <div class="booking-bar">
+    <div class="booking-field" id="fieldDates" aria-haspopup="dialog">
+      <div class="booking-label">CHECK IN – CHECK OUT</div>
+      <div class="booking-value"><span id="datesValue">Select dates</span><span aria-hidden="true">▾</span></div>
+    </div>
+    <div class="booking-field" id="fieldGuests" aria-haspopup="dialog">
+      <div class="booking-label">GUESTS & ROOMS</div>
+      <div class="booking-value"><span id="guestsValue">2 Adults, 0 Children, 1 Room</span><span aria-hidden="true">▾</span></div>
+    </div>
+    <button class="booking-cta" id="barCta">CHECK RATES</button>
+  </div>
+</div>
+
+<!-- ===== SPA TREATMENTS ===== -->
+<section id="spa-treatments" class="wellness-section container">
+  <h2 class="section-title">Spa Treatments</h2>
+  <p class="section-intro">
+    Our signature spa treatments blend modern techniques with timeless rituals, offering the ultimate in relaxation.
+  </p>
+
+  <article class="wellness-content" data-wellness-id="spa-treatments">
+    <div class="wellness-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Massage Room" class="active" data-index="0">
+        <img src="images/spa2.jpg" alt="Sauna" data-index="1">
+        <img src="images/spa3.jpg" alt="Treatment Room" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="wellness-info">
+      <h3 class="wellness-title">Signature Massage</h3>
+      <p class="wellness-desc">
+        A calming full-body massage using essential oils and customized techniques to release tension.
+      </p>
+      <ul class="wellness-stats">
+        <li>Duration: 60 min</li>
+        <li>Capacity: 1 Person</li>
+      </ul>
+      <div class="wellness-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== FITNESS CENTER ===== -->
+<section id="fitness-center" class="wellness-section container">
+  <h2 class="section-title">Fitness Center</h2>
+  <p class="section-intro">
+    State-of-the-art equipment and personal training sessions to keep your fitness goals on track.
+  </p>
+
+  <article class="wellness-content" data-wellness-id="fitness-center">
+    <div class="wellness-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Fitness Area" class="active" data-index="0">
+        <img src="images/gym2.jpg" alt="Cardio Equipment" data-index="1">
+        <img src="images/gym3.jpg" alt="Weight Area" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="wellness-info">
+      <h3 class="wellness-title">Wellness Gym</h3>
+      <p class="wellness-desc">
+        Fully equipped gym with cardio machines, weights, and personal trainers available.
+      </p>
+      <ul class="wellness-stats">
+        <li>Open Hours: 6 AM - 10 PM</li>
+        <li>Capacity: 20 Guests</li>
+      </ul>
+      <div class="wellness-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== SWIMMING POOL ===== -->
+<section id="pool" class="wellness-section container">
+  <h2 class="section-title">Swimming Pool</h2>
+  <p class="section-intro">
+    Relax in our indoor and outdoor pools, designed to refresh and energize your body.
+  </p>
+
+  <article class="wellness-content" data-wellness-id="pool">
+    <div class="wellness-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Indoor Pool" class="active" data-index="0">
+        <img src="images/pool2.jpg" alt="Outdoor Pool" data-index="1">
+        <img src="images/pool3.jpg" alt="Pool Lounge" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="wellness-info">
+      <h3 class="wellness-title">Indoor & Outdoor Pools</h3>
+      <p class="wellness-desc">
+        Enjoy year-round swimming with our heated indoor pool, or soak up the sun in our outdoor infinity pool.
+      </p>
+      <ul class="wellness-stats">
+        <li>Open Hours: 7 AM – 9 PM</li>
+        <li>Towel Service Included</li>
+      </ul>
+      <div class="wellness-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== SAUNA & STEAM ROOM ===== -->
+<section id="sauna" class="wellness-section container">
+  <h2 class="section-title">Sauna & Steam Room</h2>
+  <p class="section-intro">
+    Detoxify and unwind in our sauna and steam facilities, promoting relaxation and circulation.
+  </p>
+
+  <article class="wellness-content" data-wellness-id="sauna">
+    <div class="wellness-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Traditional Sauna" class="active" data-index="0">
+        <img src="images/sauna2.jpg" alt="Steam Room" data-index="1">
+        <img src="images/sauna3.jpg" alt="Relaxation Area" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="wellness-info">
+      <h3 class="wellness-title">Heat Therapy</h3>
+      <p class="wellness-desc">
+        Alternate between our dry sauna and steam room to enhance circulation, reduce stress, and rejuvenate your body.
+      </p>
+      <ul class="wellness-stats">
+        <li>Sessions: 30–45 min</li>
+        <li>Capacity: 6 Guests</li>
+      </ul>
+      <div class="wellness-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ===== WELLNESS PACKAGES ===== -->
+<section id="wellness-packages" class="wellness-section container">
+  <h2 class="section-title">Wellness Packages</h2>
+  <p class="section-intro">
+    Customized wellness packages combining spa, fitness, and relaxation experiences for a holistic retreat.
+  </p>
+
+  <article class="wellness-content" data-wellness-id="wellness-packages">
+    <div class="wellness-gallery">
+      <div class="main-image">
+        <img src="images/deluxe.jpg" alt="Relaxation Package" class="active" data-index="0">
+        <img src="images/pres.webp" alt="Couples Wellness Package" data-index="1">
+        <img src="images/accommo.webp" alt="Detox Retreat" data-index="2">
+        <button class="gallery-nav prev">‹</button>
+        <button class="gallery-nav next">›</button>
+      </div>
+    </div>
+    <div class="wellness-info">
+      <h3 class="wellness-title">Holistic Packages</h3>
+      <p class="wellness-desc">
+        Choose from curated wellness journeys including massages, fitness sessions, sauna access, and healthy dining options.
+      </p>
+      <ul class="wellness-stats">
+        <li>Duration: Half-day / Full-day</li>
+        <li>Capacity: Individual / Couples</li>
+      </ul>
+      <div class="wellness-actions">
+        <button class="btn-book">Book</button>
+        <button class="btn-details">Details</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+
+<!-- ===== WELLNESS TEAM SECTION ===== -->
+<section id="wellness-team" class="wellness-section container">
+  <h2 class="section-title">Meet Our Wellness Experts</h2>
+  <p class="section-intro">
+    Our dedicated wellness team brings expertise, care, and personalized attention to ensure a rejuvenating experience.
+  </p>
+
+  <div class="team-grid">
+    <article class="team-member">
+      <div class="team-photo"><img src="images/wellness/therapist1.webp" alt="Sophie Moreau"></div>
+      <div class="wellness-info">
+        <h3 class="team-name">Sophie Moreau</h3>
+        <p class="team-role">Spa Director</p>
+        <p class="wellness-desc">With over 15 years in holistic wellness, Sophie oversees all spa operations, ensuring guests enjoy a serene and restorative experience.</p>
+      </div>
+    </article>
+
+    <article class="team-member">
+      <div class="team-photo"><img src="images/wellness/therapist2.webp" alt="Lucas Martin"></div>
+      <div class="wellness-info">
+        <h3 class="team-name">Lucas Martin</h3>
+        <p class="team-role">Massage Therapist</p>
+        <p class="wellness-desc">Lucas specializes in deep tissue and therapeutic massages, tailoring each session to individual guest needs.</p>
+      </div>
+    </article>
+
+    <article class="team-member">
+      <div class="team-photo"><img src="images/wellness/therapist3.webp" alt="Isabelle Durand"></div>
+      <div class="wellness-info">
+        <h3 class="team-name">Isabelle Durand</h3>
+        <p class="team-role">Fitness Trainer</p>
+        <p class="wellness-desc">Isabelle develops customized fitness routines, guiding guests through exercises that improve strength, flexibility, and overall wellness.</p>
+      </div>
+    </article>
+
+    <article class="team-member">
+      <div class="team-photo"><img src="images/wellness/therapist4.webp" alt="Marc Lefevre"></div>
+      <div class="wellness-info">
+        <h3 class="team-name">Marc Lefevre</h3>
+        <p class="team-role">Sauna & Hydrotherapy Specialist</p>
+        <p class="wellness-desc">Marc ensures our sauna, steam, and hydrotherapy experiences are safe, effective, and deeply relaxing for all guests.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section news" id="newsletter-overview">
+  <div class="newsletter-container container">
+    <div class="newsletter-eyebrow eyebrow">Stay in touch</div>
+    <h2 class="newsletter-title">Subscribe to our newsletter</h2>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+      <input type="email" placeholder="Email address" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- UNIVERSAL DETAILS MODAL -->
+<div id="modal-overlay" class="modal-overlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" aria-label="Close">×</button>
+    <h3 id="modalTitle" class="modal-title">Details</h3>
+    <div class="modal-gallery"></div>
+    <ul class="modal-stats"></ul>
+    <p class="modal-desc"></p>
+  </div>
+</div>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container foot">
+    <div>
+      <div class="eyebrow">Luxury Hôtel de Montclair</div>
+      <p>&copy; 2025 Hôtel de Montclair. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
